@@ -1,5 +1,5 @@
 ## Hi there 👋
-i, I'm Meghana! 👋
+ I'm Meghana! 👋
 Aspiring AI & Machine Learning Engineer
 
 About Me
