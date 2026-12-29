@@ -1,5 +1,23 @@
 ## Hi there 👋
+i, I'm Meghana! 👋
+Aspiring AI & Machine Learning Engineer
 
+About Me
+- Learning Python and Data Structures & Algorithms.
+- Exploring Artificial Intelligence and Generative AI.
+- Building practical programming projects.
+- Improving problem-solving skills.
+Technical Skills
+Python
+Git
+GitHub
+DSA
+AI/ML – Learning
+
+My Projects
+- Voice Study Assistant
+- Number Guessing Game
+- More projects coming soon!
 <!--
 **Meghana152007/Meghana152007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
